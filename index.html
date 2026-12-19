@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="km" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.pudyomc.org - VPN & VPS Premium Services</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Kantumruy Pro (Khmer) & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Kantumruy Pro', 'Inter', sans-serif;
+            background-color: #0b0f19;
+            color: #e2e8f0;
+        }
+        /* Hide scrollbar for slider while keeping functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-card {
+            background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(56, 189, 248, 0.15);
+        }
+        .flag-shadow {
+            filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.5));
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col overflow-x-hidden selection:bg-cyan-500 selection:text-white">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#0b0f19]/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-shield-halved text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold tracking-tight bg-gradient-to-r from-white to-cyan-300 bg-clip-text text-transparent">pudyomc.org</span>
+                        <p class="text-[10px] text-cyan-400 font-medium tracking-widest uppercase">VPN & VPS Cloud</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu (Top Right) -->
+                <nav class="hidden md:flex items-center space-x-2">
+                    <a href="#home" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-cyan-400 hover:bg-slate-800/60 transition">Home</a>
+                    <a href="#servers" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-cyan-400 hover:bg-slate-800/60 transition">Create Account</a>
+                    <a href="#vip" class="px-4 py-2 rounded-lg text-sm font-medium text-amber-400 hover:text-amber-300 hover:bg-amber-500/10 border border-amber-500/20 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-crown text-xs"></i> Account VIP
+                    </a>
+                    <a href="#about" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-cyan-400 hover:bg-slate-800/60 transition">About Me</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900/95 border-b border-slate-800 px-4 pt-2 pb-4 space-y-1">
+            <a href="#home" class="block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Home</a>
+            <a href="#servers" class="block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Create Account</a>
+            <a href="#vip" class="block px-4 py-3 rounded-lg text-base font-medium text-amber-400 hover:bg-slate-800 flex items-center gap-2">
+                <i class="fa-solid fa-crown"></i> Account VIP
+            </a>
+            <a href="#about" class="block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">About Me</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-20">
+
+        <!-- Hero Section -->
+        <section id="home" class="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+            <!-- Background glow -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-cyan-500/15 blur-[120px] rounded-full pointer-events-none"></div>
+
+            <div class="max-w-5xl mx-auto text-center relative z-10">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-800/80 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Server ដំណើរការលឿន និងស្ថិរភាព 99.9% Uptime
+                </div>
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight mb-6">
+                    សេវាកម្ម <span class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">VPN & VPS</span> គុណភាពខ្ពស់
+                    <br class="hidden sm:block"> នៅ <span class="text-cyan-300">www.pudyomc.org</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto mb-8 leading-relaxed">
+                    ផ្គត់ផ្គង់ និងលក់ Server ល្បឿនលឿនសម្រាប់លេងហ្គេម មើលវីដេអូ 4K និងការពារឯកជនភាព។ គាំទ្រគ្រប់ប្រព័ន្ធ <strong class="text-slate-200">SSH, OpenVPN</strong> និង <strong class="text-slate-200">V2Ray</strong>។
+                </p>
+
+                <!-- Protocol Badges -->
+                <div class="flex flex-wrap justify-center gap-3 mb-10">
+                    <span class="px-4 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-sm font-semibold text-cyan-400 flex items-center gap-2">
+                        <i class="fa-solid fa-terminal"></i> SSH Tunnel
+                    </span>
+                    <span class="px-4 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-sm font-semibold text-emerald-400 flex items-center gap-2">
+                        <i class="fa-solid fa-lock"></i> OpenVPN
+                    </span>
+                    <span class="px-4 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-sm font-semibold text-purple-400 flex items-center gap-2">
+                        <i class="fa-solid fa-bolt"></i> V2Ray (VMess / VLess)
+                    </span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#servers" class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-semibold shadow-lg shadow-cyan-500/25 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-plus-circle mr-2"></i> Create Account ឥឡូវនេះ
+                    </a>
+                    <a href="#vip" class="px-8 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 font-semibold border border-amber-500/30 transition">
+                        <i class="fa-solid fa-crown mr-2"></i> មើលតម្លៃ VIP
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servers Section with Big Country Flags -->
+        <section id="servers" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-4xl font-bold text-white mb-3">ជ្រើសរើស Server តាមប្រទេស</h2>
+                <p class="text-slate-400 text-sm sm:text-base">សូមជ្រើសរើសប្រទេសខាងក្រោមដើម្បីបង្កើតគណនី SSH, OpenVPN ឬ V2Ray ដោយឥតគិតថ្លៃ ឬ VIP</p>
+            </div>
+
+            <!-- Servers Grid (Populated by JS) -->
+            <div id="servers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Server cards injected here -->
+            </div>
+        </section>
+
+        <!-- Account VIP Pricing Section -->
+        <section id="vip" class="py-16 px-4 sm:px-6 lg:px-8 bg-slate-900/40 border-y border-slate-800/80">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 text-xs font-semibold uppercase tracking-wider">Premium Plans</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-white mt-3 mb-3">គណនី VIP & VPS ល្បឿនលឿន</h2>
+                    <p class="text-slate-400 text-sm sm:text-base">ទទួលបាន Bandwidth មិនកំណត់ Ping ទាប និងការគាំទ្រពី Admin 24/7</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                    <!-- Plan 1 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-500/40 transition">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white">VIP SSH / OpenVPN</h3>
+                            <p class="text-slate-400 text-sm mt-1">ស័ក្តិសមសម្រាប់ប្រើប្រាស់ប្រចាំថ្ងៃ</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-bold text-white">$2</span>
+                                <span class="text-slate-400 text-sm">/ ខែ</span>
+                            </div>
+                            <ul class="space-y-3 text-sm text-slate-300 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Unlimited Bandwidth</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> គាំទ្រ SSH & OpenVPN</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> ល្បឿនរហូតដល់ 100Mbps</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> ភ្ជាប់បាន 1 ឧបករណ៍</li>
+                            </ul>
+                        </div>
+                        <button onclick="openContactModal('ទិញ VIP SSH/OpenVPN ($2/ខែ)')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-cyan-600 text-white font-medium transition">បញ្ជាទិញឥឡូវនេះ</button>
+                    </div>
+
+                    <!-- Plan 2 (Popular) -->
+                    <div class="relative rounded-2xl p-6 bg-gradient-to-b from-cyan-950/80 to-slate-900 border-2 border-cyan-400 flex flex-col justify-between shadow-xl shadow-cyan-500/10 transform md:-translate-y-2">
+                        <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 text-xs font-bold uppercase">ពេញនិយមបំផុត</span>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white">VIP V2Ray + All Support</h3>
+                            <p class="text-cyan-200/80 text-sm mt-1">លឿន ស្ថិរភាពខ្ពស់ សម្រាប់ Gaming</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-bold text-white">$4</span>
+                                <span class="text-slate-300 text-sm">/ ខែ</span>
+                            </div>
+                            <ul class="space-y-3 text-sm text-slate-200 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Unlimited Bandwidth</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> SSH + OpenVPN + V2Ray</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> ល្បឿនរហូតដល់ 1Gbps</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> ភ្ជាប់បាន 2 ឧបករណ៍</li>
+                            </ul>
+                        </div>
+                        <button onclick="openContactModal('ទិញ VIP V2Ray + All ($4/ខែ)')" class="w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-semibold shadow-lg transition">បញ្ជាទិញឥឡូវនេះ</button>
+                    </div>
+
+                    <!-- Plan 3 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-amber-500/40 transition">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white">Private VPS Server</h3>
+                            <p class="text-slate-400 text-sm mt-1">Server ផ្ទាល់ខ្លួនពេញលេញ (Root)</p>
+                            <div class="my-6">
+                                <span class="text-4xl font-bold text-white">$8</span>
+                                <span class="text-slate-400 text-sm">/ ខែ</span>
+                            </div>
+                            <ul class="space-y-3 text-sm text-slate-300 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> 1 vCPU / 2GB RAM / 40GB SSD</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> ទទួលបាន Full Root Access</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> ជួយដំឡើង Script VPN ឥតគិតថ្លៃ</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Dedicated IP ផ្ទាល់ខ្លួន</li>
+                            </ul>
+                        </div>
+                        <button onclick="openContactModal('ទិញ Private VPS ($8/ខែ)')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-amber-600 text-white font-medium transition">បញ្ជាទិញឥឡូវនេះ</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scroll-linked Image Slider Section -->
+        <section id="gallery" class="py-16 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">រូបភាពប្រព័ន្ធ & Server របស់យើង</h2>
+                        <p class="text-slate-400 text-sm mt-1">អូស Scroll ចុះឡើង ឬអូសផ្ដេកដើម្បីមើលស្លាយរូបភាព</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button id="slide-prev" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-slate-700 border border-slate-700 flex items-center justify-center text-white transition" aria-label="Previous">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button id="slide-next" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-slate-700 border border-slate-700 flex items-center justify-center text-white transition" aria-label="Next">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Horizontal Scrollable Slider that also moves subtly with page scroll -->
+            <div id="scroll-slider-wrapper" class="w-full overflow-x-auto no-scrollbar px-4 sm:px-6 lg:px-8 cursor-grab active:cursor-grabbing">
+                <div id="scroll-slider-track" class="flex gap-6 w-max transition-transform duration-150 ease-out pb-4">
+                    <!-- Slide 1 -->
+                    <div class="w-[300px] sm:w-[420px] rounded-2xl overflow-hidden glass-card flex-shrink-0 group">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/800x450/0f172a/38bdf8?text=Cloud+Data+Center'" alt="Data Center" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent"></div>
+                            <span class="absolute bottom-3 left-4 text-xs font-semibold px-2.5 py-1 rounded bg-cyan-500/80 text-white">High Speed</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white font-semibold">មជ្ឈមណ្ឌលទិន្នន័យស្តង់ដារអន្តរជាតិ</h3>
+                            <p class="text-slate-400 text-xs mt-1">Server ដាក់នៅ Singapore, Japan, USA, Germany ជាមួយបណ្តាញ 10Gbps។</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="w-[300px] sm:w-[420px] rounded-2xl overflow-hidden glass-card flex-shrink-0 group">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/800x450/0f172a/10b981?text=Secure+VPN'" alt="Security" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent"></div>
+                            <span class="absolute bottom-3 left-4 text-xs font-semibold px-2.5 py-1 rounded bg-emerald-500/80 text-white">Encrypted</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white font-semibold">សុវត្ថិភាព និងការការពារទិន្នន័យ</h3>
+                            <p class="text-slate-400 text-xs mt-1">អ៊ិនគ្រីបទិន្នន័យកម្រិតខ្ពស់ដោយ OpenVPN & V2Ray TLS។</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="w-[300px] sm:w-[420px] rounded-2xl overflow-hidden glass-card flex-shrink-0 group">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/800x450/0f172a/a855f7?text=Low+Ping+Gaming'" alt="Gaming" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent"></div>
+                            <span class="absolute bottom-3 left-4 text-xs font-semibold px-2.5 py-1 rounded bg-purple-500/80 text-white">Gaming Ready</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white font-semibold">Ping ទាប ស័ក្តិសមសម្រាប់ Gaming</h3>
+                            <p class="text-slate-400 text-xs mt-1">កាត់បន្ថយ Lag ពេលលេងហ្គេមអនឡាញគ្រប់ប្រភេទ។</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="w-[300px] sm:w-[420px] rounded-2xl overflow-hidden glass-card flex-shrink-0 group">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/800x450/0f172a/f59e0b?text=VPS+Control'" alt="Hardware" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent"></div>
+                            <span class="absolute bottom-3 left-4 text-xs font-semibold px-2.5 py-1 rounded bg-amber-500/80 text-white">NVMe SSD</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="text-white font-semibold">VPS ដំណើរការដោយ NVMe SSD</h3>
+                            <p class="text-slate-400 text-xs mt-1">លឿនជាង HDD ធម្មតា 10 ដង សម្រាប់ប្រព័ន្ធ Linux & Script។</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 sm:p-10 text-center">
+                <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-white text-3xl mb-5 shadow-lg shadow-cyan-500/20">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">About Me - អំពី www.pudyomc.org</h2>
+                <p class="text-slate-300 leading-relaxed text-sm sm:text-base max-w-2xl mx-auto">
+                    សួស្តី! ខ្ញុំជា Admin នៃវេបសាយ <strong>www.pudyomc.org</strong>។ យើងមានបទពិសោធន៍ក្នុងការរៀបចំ ដំឡើង និងគ្រប់គ្រង Server VPN & VPS (SSH, OpenVPN, V2Ray) ដែលមានគុណភាពខ្ពស់ តម្លៃសមរម្យ និងទំនុកចិត្តខ្ពស់សម្រាប់បងប្អូនប្រើប្រាស់ប្រចាំថ្ងៃ។
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer with Admin Info & Centered Contact Admin Button -->
+    <footer class="bg-slate-950 border-t border-slate-800/80 pt-14 pb-10 px-4 sm:px-6 lg:px-8 mt-auto">
+        <div class="max-w-5xl mx-auto text-center">
+            <h3 class="text-xl font-bold text-white mb-6">ព័ត៌មានទំនាក់ទំនង Admin</h3>
+
+            <!-- Contact Info Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10 text-left sm:text-center">
+                <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800">
+                    <i class="fa-solid fa-location-dot text-cyan-400 text-xl mb-2"></i>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">អាស័យដ្ឋាន</p>
+                    <p class="text-sm text-slate-200 mt-1">រាជធានីភ្នំពេញ, ប្រទេសកម្ពុជា</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800">
+                    <i class="fa-solid fa-phone text-emerald-400 text-xl mb-2"></i>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">លេខទូរសព្ទ</p>
+                    <p class="text-sm text-slate-200 mt-1">+855 12 345 678</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-900/70 border border-slate-800">
+                    <i class="fa-solid fa-envelope text-amber-400 text-xl mb-2"></i>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Gmail</p>
+                    <p class="text-sm text-slate-200 mt-1">admin@pudyomc.org</p>
+                </div>
+            </div>
+
+            <!-- Centered Contact Admin Button -->
+            <div class="flex justify-center mb-10">
+                <button onclick="openContactModal('ទំនាក់ទំនងទូទៅ')" class="px-10 py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-base font-bold shadow-xl shadow-cyan-500/25 flex items-center gap-3 transition transform hover:-translate-y-1">
+                    <i class="fa-solid fa-headset text-xl"></i>
+                    Contact Admin
+                </button>
+            </div>
+
+            <div class="border-t border-slate-800/80 pt-6 text-xs text-slate-500">
+                &copy; 2026 <span class="text-cyan-400 font-medium">www.pudyomc.org</span>. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Create Account Modal -->
+    <div id="create-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-md p-6 relative shadow-2xl">
+            <button onclick="closeModal('create-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white transition">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-5">
+                <span id="modal-flag" class="text-4xl"></span>
+                <div>
+                    <h3 class="text-lg font-bold text-white">Create Account</h3>
+                    <p id="modal-server-name" class="text-xs text-cyan-400 font-medium"></p>
+                </div>
+            </div>
+
+            <form id="create-account-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">ជ្រើសរើសប្រភេទ Protocol</label>
+                    <select id="acc-protocol" class="w-full px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-cyan-500">
+                        <option value="SSH Tunnel">SSH Tunnel (WS / SSL / Dropbear)</option>
+                        <option value="OpenVPN">OpenVPN (TCP / UDP)</option>
+                        <option value="V2Ray">V2Ray (VMess / VLess)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">Username</label>
+                    <input type="text" id="acc-username" required placeholder="បញ្ចូលឈ្មោះគណនី (ឧ. pudy123)" class="w-full px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-cyan-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">Password</label>
+                    <input type="password" id="acc-password" required placeholder="បញ្ចូលពាក្យសម្ងាត់" class="w-full px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-cyan-500">
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-semibold text-sm transition">
+                    បង្កើតគណនីឥឡូវនេះ
+                </button>
+            </form>
+
+            <!-- Result Box (Hidden initially) -->
+            <div id="account-result" class="hidden mt-5 p-4 rounded-xl bg-emerald-950/50 border border-emerald-500/40 text-sm">
+                <div class="flex items-center gap-2 text-emerald-400 font-bold mb-2">
+                    <i class="fa-solid fa-circle-check"></i> បង្កើតគណនីបានជោគជ័យ!
+                </div>
+                <div id="result-details" class="text-slate-200 space-y-1 text-xs font-mono bg-slate-950/70 p-3 rounded-lg"></div>
+                <button onclick="copyAccountDetails()" class="mt-3 w-full py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition">
+                    <i class="fa-solid fa-copy mr-1"></i> Copy ព័ត៌មានគណនី
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Admin Modal -->
+    <div id="contact-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-md p-6 relative shadow-2xl">
+            <button onclick="closeModal('contact-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white transition">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <h3 class="text-xl font-bold text-white mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-headset text-cyan-400"></i> ទំនាក់ទំនង Admin
+            </h3>
+            <p id="contact-topic" class="text-xs text-amber-400 mb-5"></p>
+
+            <form id="contact-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">ឈ្មោះរបស់អ្នក</label>
+                    <input type="text" required placeholder="បញ្ចូលឈ្មោះ" class="w-full px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-cyan-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">លេខទូរសព្ទ ឬ Telegram</label>
+                    <input type="text" required placeholder="ឧ. 012 345 678 ឬ @username" class="w-full px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-cyan-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">សារ</label>
+                    <textarea rows="3" required placeholder="សរសេរសារផ្ញើទៅកាន់ Admin..." class="w-full px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-cyan-500"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-semibold text-sm transition">
+                    ផ្ញើសារទៅ Admin
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-[110] hidden px-5 py-3 rounded-xl bg-emerald-600 text-white text-sm font-medium shadow-xl items-center gap-2">
+        <i class="fa-solid fa-check-circle"></i>
+        <span id="toast-msg">ជោគជ័យ!</span>
+    </div>
+
+    <script>
+        // Server Data with big country flags
+        const servers = [
+            { country: 'Singapore', flag: '🇸🇬', host: 'sg1.pudyomc.org', ping: '28 ms', status: 'Online', protocols: ['SSH', 'OpenVPN', 'V2Ray'], slots: '18/50' },
+            { country: 'Japan', flag: '🇯🇵', host: 'jp1.pudyomc.org', ping: '62 ms', status: 'Online', protocols: ['SSH', 'OpenVPN', 'V2Ray'], slots: '12/50' },
+            { country: 'United States', flag: '🇺🇸', host: 'us1.pudyomc.org', ping: '145 ms', status: 'Online', protocols: ['SSH', 'OpenVPN', 'V2Ray'], slots: '25/50' },
+            { country: 'Germany', flag: '🇩🇪', host: 'de1.pudyomc.org', ping: '160 ms', status: 'Online', protocols: ['SSH', 'OpenVPN', 'V2Ray'], slots: '9/50' },
+            { country: 'Thailand', flag: '🇹🇭', host: 'th1.pudyomc.org', ping: '22 ms', status: 'Online', protocols: ['SSH', 'OpenVPN', 'V2Ray'], slots: '31/50' },
+            { country: 'United Kingdom', flag: '🇬🇧', host: 'uk1.pudyomc.org', ping: '155 ms', status: 'Online', protocols: ['SSH', 'OpenVPN', 'V2Ray'], slots: '14/50' }
+        ];
+
+        // Render Server Cards
+        const grid = document.getElementById('servers-grid');
+        servers.forEach((srv, idx) => {
+            const card = document.createElement('div');
+            card.className = 'glass-card rounded-2xl p-6 flex flex-col items-center text-center hover:border-cyan-400/50 transition-all duration-300 hover:-translate-y-1';
+            card.innerHTML = `
+                <div class="w-full flex justify-between items-center text-xs mb-3">
+                    <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 font-medium flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> ${srv.status}
+                    </span>
+                    <span class="text-slate-400"><i class="fa-solid fa-gauge-high text-cyan-400 mr-1"></i>${srv.ping}</span>
+                </div>
+                <div class="text-7xl my-3 flag-shadow select-none">${srv.flag}</div>
+                <h3 class="text-xl font-bold text-white mt-1">${srv.country}</h3>
+                <p class="text-xs font-mono text-cyan-400/90 mt-1 mb-4">${srv.host}</p>
+                <div class="flex flex-wrap justify-center gap-1.5 mb-5">
+                    ${srv.protocols.map(p => `<span class="px-2.5 py-0.5 rounded-md bg-slate-800 border border-slate-700 text-[11px] font-medium text-slate-300">${p}</span>`).join('')}
+                </div>
+                <p class="text-xs text-slate-400 mb-4">គណនីនៅទំនេរ: <span class="text-white font-semibold">${srv.slots}</span></p>
+                <button onclick="openCreateModal(${idx})" class="w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-semibold text-sm shadow-lg shadow-cyan-500/20 transition">
+                    <i class="fa-solid fa-user-plus mr-1.5"></i> Create Account
+                </button>
+            `;
+            grid.appendChild(card);
+        });
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Modal Logic
+        let selectedServer = null;
+        let lastResultText = '';
+
+        function openCreateModal(index) {
+            selectedServer = servers[index];
+            document.getElementById('modal-flag').textContent = selectedServer.flag;
+            document.getElementById('modal-server-name').textContent = `${selectedServer.country} (${selectedServer.host})`;
+            document.getElementById('account-result').classList.add('hidden');
+            document.getElementById('create-account-form').reset();
+            const modal = document.getElementById('create-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function openContactModal(topic) {
+            document.getElementById('contact-topic').textContent = `ប្រធានបទ៖ ${topic}`;
+            const modal = document.getElementById('contact-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Handle Create Account Submit
+        document.getElementById('create-account-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const protocol = document.getElementById('acc-protocol').value;
+            const user = document.getElementById('acc-username').value.trim();
+            const pass = document.getElementById('acc-password').value.trim();
+            if (!selectedServer) return;
+
+            lastResultText = `Host: ${selectedServer.host}\nProtocol: ${protocol}\nUsername: ${user}\nPassword: ${pass}\nPort: 443 / 80 / 1194\nExpired: 3 Days (Free Trial)`;
+            document.getElementById('result-details').innerText = lastResultText;
+            document.getElementById('account-result').classList.remove('hidden');
+            showToast('បង្កើតគណនីបានជោគជ័យ!');
+        });
+
+        // Copy using execCommand for iframe compatibility
+        function copyAccountDetails() {
+            const temp = document.createElement('textarea');
+            temp.value = lastResultText;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast('បាន Copy ព័ត៌មានគណនី!');
+        }
+
+        // Handle Contact Form Submit
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            closeModal('contact-modal');
+            e.target.reset();
+            showToast('សារត្រូវបានផ្ញើទៅកាន់ Admin រួចរាល់!');
+        });
+
+        // Toast Helper
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+
+        // Scroll-linked Slider Animation & Buttons
+        const sliderWrapper = document.getElementById('scroll-slider-wrapper');
+        const sliderTrack = document.getElementById('scroll-slider-track');
+        const prevBtn = document.getElementById('slide-prev');
+        const nextBtn = document.getElementById('slide-next');
+
+        prevBtn.addEventListener('click', () => {
+            sliderWrapper.scrollBy({ left: -360, behavior: 'smooth' });
+        });
+        nextBtn.addEventListener('click', () => {
+            sliderWrapper.scrollBy({ left: 360, behavior: 'smooth' });
+        });
+
+        // Subtle horizontal shift as the user scrolls down the page
+        window.addEventListener('scroll', () => {
+            const rect = sliderWrapper.getBoundingClientRect();
+            const windowHeight = window.innerHeight;
+            if (rect.top < windowHeight && rect.bottom > 0) {
+                const progress = (windowHeight - rect.top) / (windowHeight + rect.height);
+                const shift = Math.min(Math.max((progress - 0.5) * -120, -80), 80);
+                sliderTrack.style.transform = `translateX(${shift}px)`;
+            }
+        }, { passive: true });
+    </script>
+</body>
+</html>
